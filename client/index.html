@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mini POS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Mini POS 🧾</h1>
+
+    <div class="form">
+        <input type="text" id="name" placeholder="Product Name">
+        <input type="number" id="price" placeholder="Price">
+        <input type="number" id="quantity" placeholder="Quantity">
+        <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <div class="discount">
+        <input type="text" id="discountCode" placeholder="Discount Code (DESC10)">
+        <button onclick="loadCart()">Apply</button>
+    </div>
+
+    <h2>Cart</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Subtotal</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="cartBody"></tbody>
+    </table>
+
+    <div class="totals">
+        <p>Subtotal: <span id="subtotal"></span></p>
+        <p>IVA (19%): <span id="iva"></span></p>
+        <p>Discount: <span id="discount"></span></p>
+        <h3>Total: <span id="total"></span></h3>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
